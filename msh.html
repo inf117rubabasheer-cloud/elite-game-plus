@@ -1,0 +1,401 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Elite Game Plus</title>
+
+    <link rel="stylesheet" href="msh.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <div class="logo">
+            Elite <span>Game Plus</span>
+        </div>
+
+        <button class="menu-btn" onclick="toggleMenu()"
+            aria-label="Open menu">
+            ☰
+        </button>
+
+        <nav id="navbar">
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="cart-btn" onclick="openCart()"
+            aria-label="Open shopping cart">
+
+            🛒 Cart
+            <span id="cart-count" aria-live="polite">0</span>
+
+        </button>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Home Section -->
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <h1>Welcome to Elite Game Plus</h1>
+
+                <p>
+                    Discover the best gaming accessories
+                    and enjoy an amazing gaming experience.
+                </p>
+
+                <a href="#products" class="btn">
+                    Explore Products
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Products Section -->
+        <section id="products" class="products">
+
+            <h2>Our Products</h2>
+
+            <p>
+                Choose your favorite gaming accessories.
+            </p>
+
+            <div class="product-container">
+
+                <!-- Product 1 -->
+                <div class="product">
+
+                    <img src="images/mou.jpg"
+                        alt="Gaming Mouse">
+
+                    <h3>Gaming Mouse</h3>
+
+                    <p>
+                        High quality mouse for professional gaming.
+                    </p>
+
+                    <span class="price">$30</span>
+
+                    <button class="btn buy-btn"
+                        onclick="addToCart('Gaming Mouse', 30)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+
+                <!-- Product 2 -->
+                <div class="product">
+
+                    <img src="images/key.jpg"
+                        alt="Gaming Keyboard">
+
+                    <h3>Gaming Keyboard</h3>
+
+                    <p>
+                        Comfortable keyboard with RGB lighting.
+                    </p>
+
+                    <span class="price">$45</span>
+
+                    <button class="btn buy-btn"
+                        onclick="addToCart('Gaming Keyboard', 45)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+
+                <!-- Product 3 -->
+                <div class="product">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1599669454699-248893623440"
+                        alt="Gaming Headset">
+
+                    <h3>Gaming Headset</h3>
+
+                    <p>
+                        Enjoy clear sound while playing games.
+                    </p>
+
+                    <span class="price">$35</span>
+
+                    <button class="btn buy-btn"
+                        onclick="addToCart('Gaming Headset', 35)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+
+                <!-- Product 4 -->
+                <div class="product">
+
+                    <img src="images/con.jpg"
+                        alt="Gaming Controller">
+
+                    <h3>Gaming Controller</h3>
+
+                    <p>
+                        Comfortable controller for your games.
+                    </p>
+
+                    <span class="price">$100</span>
+
+                    <button class="btn buy-btn"
+                        onclick="addToCart('Gaming Controller', 100)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+
+                <!-- Product 5 -->
+                <div class="product">
+
+                    <img src="images/ppc.jpg"
+                        alt="Gaming PC">
+
+                    <h3>Gaming PC</h3>
+
+                    <p>
+                        Powerful PC for an amazing gaming experience.
+                    </p>
+
+                    <span class="price">$1200</span>
+
+                    <button class="btn buy-btn"
+                        onclick="addToCart('Gaming PC', 1200)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Features Section -->
+        <section class="features">
+
+            <h2>Why Choose Us?</h2>
+
+            <div class="features-container">
+
+                <div class="feature">
+                    <h3>High Quality</h3>
+                    <p>We offer quality gaming accessories.</p>
+                </div>
+
+                <div class="feature">
+                    <h3>Good Prices</h3>
+                    <p>Enjoy our competitive prices.</p>
+                </div>
+
+                <div class="feature">
+                    <h3>Customer Service</h3>
+                    <p>We care about our customers.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section id="about" class="about">
+
+            <h1>About Us</h1>
+
+            <img src="images/11.jpg"
+                alt="Gaming Room">
+
+            <h2>Welcome to Elite Game Plus</h2>
+
+            <p>
+                Elite Game Plus is a store specialized
+                in gaming accessories and equipment.
+                We offer different products such as
+                gaming keyboards, mice, headsets
+                and controllers.
+            </p>
+
+            <h2>Our Mission</h2>
+
+            <p>
+                Our mission is to provide gamers
+                with quality products and excellent
+                customer service.
+            </p>
+
+        </section>
+
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+
+            <h1>Contact Us</h1>
+
+            <p>
+                Have a question? Send us a message.
+            </p>
+
+            <form id="contactForm">
+
+                <label for="name">Your Name</label>
+
+                <input type="text" id="name"
+                    placeholder="Enter your name" required>
+
+
+                <label for="email">Your Email</label>
+
+                <input type="email" id="email"
+                    placeholder="Enter your email" required>
+
+
+                <label for="subject">Subject</label>
+
+                <input type="text" id="subject"
+                    placeholder="Enter the subject" required>
+
+
+                <label for="message">Your Message</label>
+
+                <textarea id="message"
+                    placeholder="Write your message"
+                    required></textarea>
+
+
+                <button type="submit" class="btn">
+                    Send Message
+                </button>
+
+            </form>
+
+
+            <!-- Store Information -->
+            <div class="contact-info">
+
+                <h2>Our Information</h2>
+                <br>
+
+                <p>Address: BABYLON HILLAH</p>
+
+                <p>Email: EliteGamePlus@gmail.com</p>
+
+                <p>Phone: 0780 123 4567</p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Shopping Cart Overlay -->
+    <div id="cart-overlay"
+        class="cart-overlay"
+        onclick="closeCart()">
+    </div>
+
+
+    <!-- Shopping Cart -->
+    <div id="cart-sidebar"
+        class="cart-sidebar"
+        role="region"
+        aria-label="Shopping cart">
+
+        <div class="cart-header">
+
+            <h2>Shopping Cart 🛒</h2>
+
+            <button class="close-cart"
+                onclick="closeCart()"
+                aria-label="Close shopping cart">
+
+                &times;
+
+            </button>
+
+        </div>
+
+
+        <!-- Cart Items -->
+        <div id="cart-items" class="cart-items"
+            aria-live="polite">
+
+            <p class="empty-cart">
+                Your cart is empty.
+            </p>
+
+        </div>
+
+
+        <!-- Cart Footer -->
+        <div class="cart-footer">
+
+            <div class="cart-total">
+
+                <span>Total:</span>
+
+                <span id="cart-total">$0</span>
+
+            </div>
+
+            <button class="btn checkout-btn"
+                onclick="checkout()">
+
+                Buy Now
+
+            </button>
+
+            <button class="clear-btn"
+                onclick="clearCart()">
+
+                Clear Cart
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Elite Game Plus.
+            All Rights Reserved.
+        </p>
+
+        <a href="#home">Back to Top</a>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="msh.js"></script>
+
+</body>
+
+</html>
